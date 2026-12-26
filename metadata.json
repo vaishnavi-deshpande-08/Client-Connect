@@ -1,0 +1,6 @@
+{
+  "name": "ClientConnect",
+  "description": "Frontend-only React Sales CRM dashboard for managing leads, contacts, sales pipelines, notes, follow-ups, and Chart.js pipeline analytics with Local Storage.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
